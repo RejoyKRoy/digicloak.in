@@ -101,6 +101,9 @@ body::before{
 }
 .shell{position:relative;z-index:1;}
 .wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gut);}
+/* .hero and .band reset padding to 0 on the sides and come later in the cascade than .wrap, which stripped the side gutter on phones.
+   This restores it for every <section class="... wrap">. */
+section.wrap{padding-inline:var(--gut);}
 
 :focus-visible{outline:2px solid var(--signal);outline-offset:3px;border-radius:3px;}
 .skip{
@@ -608,7 +611,7 @@ section.wrap{padding-inline:var(--gut);}   /* .band / .hero reset padding to 0 o
           "name": "How does the 10-day free trial work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Create a Trackobee workspace with your work email, install the agent on your computers and use every feature for 10 days. No card is needed to start. To keep using Trackobee afterwards, message us on WhatsApp and choose a licence."
+            "text": "Create a Trackobee workspace with your work email, install the agent on your computers and use every feature for 10 days. No card is needed to start. When the 10 days end, computers stop reporting until a licence is added. Nothing is deleted: you can still sign in, view and export your data. Message us on WhatsApp to buy a licence, and reporting resumes within about a minute of it being recorded."
           }
         },
         {
@@ -616,7 +619,7 @@ section.wrap{padding-inline:var(--gut);}   /* .band / .hero reset padding to 0 o
           "name": "What does the $25 per PC licence include?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A one-time payment of $25 for each computer you monitor, with a lifetime licence for that computer. If you have many computers or want one price for the whole company, ask about the unlimited-devices licence on WhatsApp."
+            "text": "A one-time payment of $25 for each computer you monitor, with a lifetime licence for that computer. A computer holds its licence while it reports; one that stops reporting for 30 days frees its seat for another PC. If you have many computers or want one price for the whole company, ask about the unlimited-devices licence on WhatsApp."
           }
         },
         {
@@ -829,8 +832,8 @@ section.wrap{padding-inline:var(--gut);}   /* .band / .hero reset padding to 0 o
     <p>Anything else? Message us on WhatsApp and we will reply directly.</p>
   </div>
   <div class="faq">
-    <details><summary>How does the 10-day free trial work?</summary><div class="ans">Create a Trackobee workspace with your work email, install the agent on your computers and use every feature for 10 days. No card is needed to start. To keep using Trackobee afterwards, message us on WhatsApp and choose a licence.</div></details>
-    <details><summary>What does the $25 per PC licence include?</summary><div class="ans">A one-time payment of $25 for each computer you monitor, with a lifetime licence for that computer. If you have many computers or want one price for the whole company, ask about the unlimited-devices licence on WhatsApp.</div></details>
+    <details><summary>How does the 10-day free trial work?</summary><div class="ans">Create a Trackobee workspace with your work email, install the agent on your computers and use every feature for 10 days. No card is needed to start. When the 10 days end, computers stop reporting until a licence is added. Nothing is deleted: you can still sign in, view and export your data. Message us on WhatsApp to buy a licence, and reporting resumes within about a minute of it being recorded.</div></details>
+    <details><summary>What does the $25 per PC licence include?</summary><div class="ans">A one-time payment of $25 for each computer you monitor, with a lifetime licence for that computer. A computer holds its licence while it reports; one that stops reporting for 30 days frees its seat for another PC. If you have many computers or want one price for the whole company, ask about the unlimited-devices licence on WhatsApp.</div></details>
     <details><summary>How does the unlimited-devices licence work?</summary><div class="ans">It is a single one-time charge with no per-PC count, priced to your organisation. Message us on WhatsApp with roughly how many computers and sites you have, and we will quote you.</div></details>
     <details><summary>What does the Trackobee agent collect?</summary><div class="ans">Computer name, IP addresses, OS user, lock and idle state, the foreground application name, browser page titles, hardware inventory and approximate city-level location. With the optional browser extension it also reads the domain of the active tab. It never collects keystrokes, screenshots, file contents, full URLs, clipboard, microphone or camera, and each data stream can be switched off by the admin.</div></details>
     <details><summary>Does Trackobee block websites or read private content?</summary><div class="ans">No. The content filter only reports who visited the domains or keywords you list. Nothing is blocked, and nothing is flagged until you add an entry.</div></details>
