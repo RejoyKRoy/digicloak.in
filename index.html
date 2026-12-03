@@ -124,6 +124,9 @@ body::before{
 }
 .shell{position:relative;z-index:1;}
 .wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gut);}
+/* .hero and .band reset padding to 0 on the sides and come later in the cascade than .wrap, which stripped the side gutter on phones.
+   This restores it for every <section class="... wrap">. */
+section.wrap{padding-inline:var(--gut);}
 
 :focus-visible{outline:2px solid var(--signal);outline-offset:3px;border-radius:3px;}
 .skip{
